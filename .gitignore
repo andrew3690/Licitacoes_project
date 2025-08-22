@@ -1,0 +1,5 @@
+/Licitacoes
+*.pyc
+*.env
+__init__.py
+*.csv
